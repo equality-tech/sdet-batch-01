@@ -39,10 +39,16 @@
 //   console.log("hanlded...!");
 // }
 
+let a : any = 1;
 
-// let a : unknown = 1;
+try {
+    console.log(a.toUpperCase());    
+} catch (error) {
+    
+}
 
-// if(typeof a=== "string")
-//     console.log(a.toUpperCase());
-// else
-//     console.log(a);
+let u : unknown = 1;
+if(typeof u=== "string")
+    console.log(u.toUpperCase());
+else
+    console.log(u);
