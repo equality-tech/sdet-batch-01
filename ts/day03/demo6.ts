@@ -38,14 +38,19 @@ class Cat extends Animal{
     }
 }
 
-let c=new Cat();
-c.makeSound();
-c.doSomething();
+// let c=new Cat();
+// c.makeSound();
+// c.doSomething();
 
-console.log(c.add(9,8));
+// console.log(c.add(9,8));
 
 
-let d = new Dog();
-d.makeSound();
-d.doSomething();
-console.log(d.add(1, 3));
+// let d = new Dog();
+// d.makeSound();
+// d.doSomething();
+// console.log(d.add(1, 3));
+
+let a = [new Dog(), new Cat()];
+for(let obj of a){
+    obj.makeSound();
+}
