@@ -1,6 +1,7 @@
 record
 callback in TS
 asynchronoues prog in JS/TS
+regex in ts
 
 //assignment
 shallow copy/deep copy
