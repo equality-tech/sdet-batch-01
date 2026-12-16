@@ -13,7 +13,10 @@ import { defineConfig, devices } from '@playwright/test';
  */
 export default defineConfig({
   testDir: './src/tests',
+<<<<<<< HEAD
   testMatch: /.*\.spec\.ts/,
+=======
+>>>>>>> 88604c52c4f281f077a682dad0eaa300137ab185
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
@@ -31,7 +34,10 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
+<<<<<<< HEAD
     //testIdAttribute: 'data-qa-id'
+=======
+>>>>>>> 88604c52c4f281f077a682dad0eaa300137ab185
   },
 
   /* Configure projects for major browsers */
