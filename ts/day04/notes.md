@@ -1,5 +1,5 @@
-record
-callback in TS
+records
+callbacks in TS
 asynchronoues prog in JS/TS
 regex in ts
 
