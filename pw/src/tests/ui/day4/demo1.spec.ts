@@ -45,7 +45,7 @@ test('basic 2nd test', async ({page}) => {
 
 });
 
-test.only('basic 3rd test', async ({page}) => {
+test('basic 3rd test', async ({page}) => {
 
 
     await page.goto("https://mdbasheer333.github.io/equalitydemosite/#dropdown-single");
