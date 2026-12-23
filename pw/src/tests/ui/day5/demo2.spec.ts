@@ -26,7 +26,7 @@ test('basic 1st test', async ({ page }) => {
 
 });
 
-test.only('basic 2nd test', async ({ page }) => {
+test('basic 2nd test', async ({ page }) => {
 
 
     await page.goto("https://mdbasheer333.github.io/equalitydemosite/#data-testid-demo");
