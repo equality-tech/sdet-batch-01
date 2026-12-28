@@ -5,12 +5,10 @@
   // Waiting and element count
   await locator.waitFor();
   await locator.waitForFunction((element) => element);
- 
-  await locator.setChecked(true);
-  await locator.selectText();
-
   await locator.dispatchEvent("click");
 
+  await locator.setChecked(true);
+  await locator.selectText();
   // JavaScript execution
   await locator.evaluate((element) => element);
   await locator.evaluateAll((elements) => elements);
@@ -20,14 +18,15 @@
   await locator.elementHandle();
   await locator.elementHandles();
 
-  // Accessibility
-  await locator.ariaSnapshot();
-  await locator.ariaSnapshotJSON();
-
   // Screenshots and highlighting
   await locator.screenshot({ path: "locator.png" });
   await locator.scrollIntoViewIfNeeded();
 
+
+  // Accessibility
+  await locator.ariaSnapshot();
+  await locator.ariaSnapshotJSON();
+  
   locator.page();
 
 ## =======================================
