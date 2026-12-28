@@ -1,74 +1,15 @@
 ## =======================================
-  const locator = page.locator("body");
-
-  // Finding and chaining locators
-  locator.locator("child");
+ 
   locator.frameLocator("iframe");
-  locator.getByRole("button");
-  locator.getByText("Text");
-  locator.getByLabel("Label");
-  locator.getByPlaceholder("Placeholder");
-  locator.getByAltText("Alt text");
-  locator.getByTitle("Title");
-  locator.getByTestId("test-id");
-  locator.filter({ hasText: "Text" });
-  locator.and(page.locator("visible=true"));
-  locator.or(page.locator("text=Alternative"));
-  locator.first();
-  locator.last();
-  locator.nth(0);
-  locator.all();
-
+ 
   // Waiting and element count
   await locator.waitFor();
   await locator.waitForFunction((element) => element);
-  await locator.count();
-
-  // Clicking and mouse actions
-  await locator.click();
-  await locator.dblclick();
-  await locator.tap();
-  await locator.hover();
-  await locator.dragTo(page.locator("target"));
-  await locator.drop(page.locator("target"));
-
-  // Text and input actions
-  await locator.fill("value");
-  await locator.type("text");
-  await locator.pressSequentially("text");
-  await locator.press("Enter");
-  await locator.clear();
-  await locator.focus();
-  await locator.blur();
-  await locator.setInputFiles("file.txt");
-
-  // Selection actions
-  await locator.check();
-  await locator.uncheck();
+ 
   await locator.setChecked(true);
-  await locator.selectOption("value");
-
-  // Text selection and events
+ 
   await locator.selectText();
   await locator.dispatchEvent("click");
-
-  // Element information
-  await locator.textContent();
-  await locator.innerText();
-  await locator.innerHTML();
-  await locator.inputValue();
-  await locator.getAttribute("id");
-  await locator.boundingBox();
-
-  // Element state
-  await locator.isChecked();
-  await locator.isDisabled();
-  await locator.isEditable();
-  await locator.isEnabled();
-  await locator.isHidden();
-  await locator.isVisible();
-  await locator.allInnerTexts();
-  await locator.allTextContents();
 
   // JavaScript execution
   await locator.evaluate((element) => element);
@@ -85,55 +26,29 @@
 
   // Screenshots and highlighting
   await locator.screenshot({ path: "locator.png" });
-  await locator.highlight();
-  await locator.hideHighlight();
   await locator.scrollIntoViewIfNeeded();
 
-  // Description and page access
-  locator.describe("Main page locator");
   locator.page();
 
 ## =======================================
 
-  await page.goto("https://example.com");
+  
   await page.reload();
-  await page.goBack();
-  await page.goForward();
+  
   await page.waitForURL("**/*");
   await page.waitForLoadState();
   await page.waitForNavigation();
   await page.close();
 
   // Locators
-  const locator = page.locator("body");
   page.frameLocator("iframe");
-  page.locator("input");
-  page.getByRole("button");
-  page.getByText("Text");
-  page.getByLabel("Label");
-  page.getByPlaceholder("Placeholder");
-  page.getByAltText("Alt text");
-  page.getByTitle("Title");
-  page.getByTestId("test-id");
   page.frames();
   page.mainFrame();
   page.frame("frame-name");
 
   // Element actions
-  await page.click("button");
-  await page.dblclick("button");
-  await page.tap("button");
-  await page.hover("button");
-  await page.fill("input", "value");
-  await page.type("input", "text");
-  await page.press("input", "Enter");
-  await page.check("input");
-  await page.uncheck("input");
+
   await page.setChecked("input", true);
-  await page.selectOption("select", "value");
-  await page.focus("input");
-  await page.setInputFiles("input", "file.txt");
-  await page.dragAndDrop("source", "target");
   await page.dispatchEvent("button", "click");
 
   // Waiting
@@ -145,22 +60,10 @@
   await page.waitForResponse("**/*");
 
   // Element information
-  await page.getAttribute("button", "id");
-  await page.inputValue("input");
-  await page.innerHTML("div");
-  await page.innerText("div");
   await page.textContent("div");
-  await page.title();
-  await page.url();
   await page.content();
 
   // Element state
-  await page.isChecked("input");
-  await page.isDisabled("button");
-  await page.isEditable("input");
-  await page.isEnabled("button");
-  await page.isHidden("div");
-  await page.isVisible("div");
   await page.isClosed();
 
   // JavaScript execution
