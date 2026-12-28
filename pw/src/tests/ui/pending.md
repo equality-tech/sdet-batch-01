@@ -7,8 +7,8 @@
   await locator.waitForFunction((element) => element);
  
   await locator.setChecked(true);
- 
   await locator.selectText();
+
   await locator.dispatchEvent("click");
 
   // JavaScript execution
@@ -32,7 +32,6 @@
 
 ## =======================================
 
-  
   await page.reload();
   
   await page.waitForURL("**/*");
@@ -114,7 +113,6 @@
 
   // Utilities
   await page.pause();
-  await page.hideHighlight();
   page.video();
   page.viewportSize();
 
