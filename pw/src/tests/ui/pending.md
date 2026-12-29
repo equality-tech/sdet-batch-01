@@ -29,6 +29,15 @@
   await page.waitForURL("**/*");
   await page.waitForLoadState();
   await page.waitForNavigation();
+
+   // Waiting
+  await page.waitForSelector("button");
+  await page.waitForFunction(() => true);
+  await page.waitForTimeout(1000);
+  await page.waitForEvent("request");
+  await page.waitForRequest("**/*");
+  await page.waitForResponse("**/*");
+
   await page.close();
 
   // Locators
@@ -36,14 +45,6 @@
   page.frames();
   page.mainFrame();
   page.frame("frame-name");
-
-  // Waiting
-  await page.waitForSelector("button");
-  await page.waitForFunction(() => true);
-  await page.waitForTimeout(1000);
-  await page.waitForEvent("request");
-  await page.waitForRequest("**/*");
-  await page.waitForResponse("**/*");
 
   // Element state
   await page.isClosed();

@@ -34,7 +34,7 @@ export default defineConfig({
   reporter: 'html',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
-    actionTimeout: 30000 * 3,
+    actionTimeout: 10000,
     navigationTimeout: 30000,
     headless: false,
 
