@@ -37,11 +37,6 @@
   page.mainFrame();
   page.frame("frame-name");
 
-  // Element actions
-
-  await page.setChecked("input", true);
-  await page.dispatchEvent("button", "click");
-
   // Waiting
   await page.waitForSelector("button");
   await page.waitForFunction(() => true);
@@ -49,10 +44,6 @@
   await page.waitForEvent("request");
   await page.waitForRequest("**/*");
   await page.waitForResponse("**/*");
-
-  // Element information
-  await page.textContent("div");
-  await page.content();
 
   // Element state
   await page.isClosed();
