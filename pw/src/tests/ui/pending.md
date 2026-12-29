@@ -2,13 +2,6 @@
  
   locator.frameLocator("iframe");
  
-  // Waiting and element count
-  await locator.waitFor();
-  await locator.waitForFunction((element) => element);
-  await locator.dispatchEvent("click");
-
-  await locator.setChecked(true);
-  await locator.selectText();
   // JavaScript execution
   await locator.evaluate((element) => element);
   await locator.evaluateAll((elements) => elements);

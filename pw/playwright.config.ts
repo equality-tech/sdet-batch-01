@@ -15,10 +15,12 @@ export default defineConfig({
 
   testDir: './src/tests',
   testMatch: /.*\.spec\.ts/,
-  
-  //timeout: 5 * 60 * 1000,
-  //globalTimeout:  0,
-  //retries: 0,
+  expect: {
+    timeout: 40000,
+  },
+  timeout: 5 * 60 * 1000,
+  globalTimeout:  0,
+  retries: 0,
 
   /* Run tests in files in parallel */
   fullyParallel: true,
@@ -32,7 +34,8 @@ export default defineConfig({
   reporter: 'html',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
-    
+    actionTimeout: 30000 * 3,
+    navigationTimeout: 30000,
     headless: false,
 
     /* Base URL to use in actions like `await page.goto('')`. */
