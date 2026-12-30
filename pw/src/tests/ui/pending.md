@@ -2,39 +2,13 @@
  
   locator.frameLocator("iframe");
  
-  // JavaScript execution
-  await locator.evaluate((element) => element);
-  await locator.evaluateAll((elements) => elements);
-  await locator.evaluateHandle((element) => element);
-
-  // Element handles
-  await locator.elementHandle();
-  await locator.elementHandles();
-
-  // Screenshots and highlighting
-  await locator.screenshot({ path: "locator.png" });
-  await locator.scrollIntoViewIfNeeded();
-
-
   // Accessibility
   await locator.ariaSnapshot();
   await locator.ariaSnapshotJSON();
-  
-  locator.page();
 
 ## =======================================
-
-  await page.reload();
   
-  await page.waitForURL("**/*");
-  await page.waitForLoadState();
-  await page.waitForNavigation();
-
-   // Waiting
-  await page.waitForSelector("button");
-  await page.waitForFunction(() => true);
-  await page.waitForTimeout(1000);
-  await page.waitForEvent("request");
+ 
   await page.waitForRequest("**/*");
   await page.waitForResponse("**/*");
 

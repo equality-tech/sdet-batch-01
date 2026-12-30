@@ -19,9 +19,9 @@ import { test, expect } from "@playwright/test";
     // await page.locator("#showMessageBtn").dispatchEvent('click');
     // console.log("clicked...!");
     
-    // await page.locator("#messageContainer").waitForFunction((ele) => ele.textContent !== "");
-    // const tx = await page.locator("#messageContainer").textContent();
-    // console.log(tx); 
+    //  await page.locator("#messageContainer").waitForFunction((ele) => ele.textContent !== "");
+    //  const tx = await page.locator("#messageContainer").textContent();
+    //  console.log(tx); 
 
     await page.waitForTimeout(4000); 
 

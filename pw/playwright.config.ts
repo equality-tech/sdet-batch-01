@@ -37,7 +37,7 @@ export default defineConfig({
     actionTimeout: 10000,
     navigationTimeout: 30000,
     headless: false,
-
+    
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
 
