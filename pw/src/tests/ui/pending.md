@@ -8,12 +8,6 @@
 
 ## =======================================
   
- 
-  await page.waitForRequest("**/*");
-  await page.waitForResponse("**/*");
-
-  await page.close();
-
   // Locators
   page.frameLocator("iframe");
   page.frames();
@@ -24,8 +18,6 @@
   await page.isClosed();
 
   // JavaScript execution
-  await page.evaluate(() => document.title);
-  await page.evaluateHandle(() => document.body);
   await page.addInitScript(() => {});
   await page.exposeFunction("example", () => {});
   await page.exposeBinding("exampleBinding", () => {});
@@ -35,7 +27,6 @@
   page.workers();
 
   // Network and routing
-  await page.route("**/*", async route => route.continue());
   await page.routeWebSocket("**/*", ws => ws.close());
   await page.routeFromHAR("example.har");
   await page.unroute("**/*");
@@ -45,7 +36,6 @@
   page.opener;
 
   // Page output
-  await page.screenshot({ path: "page.png" });
   await page.pdf({ path: "page.pdf" });
   await page.setContent("<h1>Hello</h1>");
   await page.addScriptTag({ content: "console.log('script')" });
