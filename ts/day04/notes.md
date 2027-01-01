@@ -11,7 +11,7 @@ file handling in node
 
 map vs records vs interface vs object (obj = {})
 
-npm, npx, package.json
 regex in ts
+npm, npx, package.json
 
 ================================================
