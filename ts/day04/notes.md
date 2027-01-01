@@ -6,10 +6,11 @@ promise methods
 shallow copy/deep copy
 function clousers
 
-map vs records vs interface vs object (obj = {})
 json, JSON.parse, JSON.stringify
-
 file handling in node
+
+map vs records vs interface vs object (obj = {})
+
 npm, npx, package.json
 regex in ts
 
