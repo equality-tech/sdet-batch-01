@@ -67,7 +67,3 @@
   // Locator handlers
   await page.addLocatorHandler(page.locator("dialog"), async () => {});
   await page.removeLocatorHandler(page.locator("dialog"));
-
-  // Scripts and attachments
-  await page.addScriptTag({ url: "https://example.com/script.js" });
-  await page.addStyleTag({ url: "https://example.com/style.css" });
