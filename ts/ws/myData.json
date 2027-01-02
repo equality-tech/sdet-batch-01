@@ -1,0 +1,52 @@
+[
+
+ {
+    "fname": "basheer",
+    "lname": "mohammad",
+    "id": "<<#id>>",
+    "age": 35,
+    "phone": null,
+    "teacher": true,
+    "profession": "sdet",
+    "lang": [
+        "eng",
+        "tel",
+        "hindi"
+    ],
+    "address": {
+        "permant": {
+            "city": "hyd",
+            "zip": 500008
+        },
+        "current": {
+            "city": "helhi",
+            "zip": 500088
+        }
+    }
+},
+
+ {
+    "fname": "basheer",
+    "lname": "mohammad",
+    "age": 35,
+    "phone": null,
+    "profession": "sdet",
+    "lang": [
+        "eng",
+        "tel",
+        "hindi"
+    ],
+    "address": {
+        "permant": {
+            "city": "hyd",
+            "zip": 500008
+        },
+        "current": {
+            "city": "helhi",
+            "zip": 500088
+        }
+    }
+}
+
+
+]
