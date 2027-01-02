@@ -1,9 +1,6 @@
 ## =============================================
 
-file handling in node
-map vs records vs interface vs object (obj = {})
 regex in ts
-
 npm, npx, package.json
 
 ## =======================================
